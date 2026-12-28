@@ -4,7 +4,7 @@ import h5py
 import numpy as np
 
 DB_PATH = "battery.db"
-DATA_DIR = "data"
+DATA_DIR = "../data"
 
 if os.path.exists(DB_PATH):
     os.remove(DB_PATH)
