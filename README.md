@@ -8,7 +8,7 @@ So I built a pipeline to fix that.
 
 Severson et al., 2019: LFP / graphite cells, cycled to 80% SOH. MIT / Stanford / Toyota Research Institute.
 
-Download the 3 .mat files from https://data.matr.io/1/projects/5c48dd2bc625d700019f3204 and put them in `data/`:
+Download the 3 .mat files from https://data.matr.io/1/projects/5c48dd2bc625d700019f3204 and put them in ../data/ (a data folder next to this repo folder):
 
 - `2017-05-12_batchdata_updated_struct_errorcorrect.mat`
 - `2017-06-30_batchdata_updated_struct_errorcorrect.mat`
@@ -45,7 +45,7 @@ Same ΔQ feature from the paper, but now calculated directly in SQL. No more re-
 
 | File | What it does |
 | --- | --- |
-| build_db.py | Parses .mat files in `data/` and builds battery.db |
+| build_db.py | Parses .mat files in `../data/` and builds battery.db |
 | schema.sql | Creates cells and cycles |
 | queries.sql | The 5 queries |
 | predict_baseline.py | Baseline model on top of the DB |
